@@ -1,0 +1,14 @@
+{
+  "name": "shopping-cart-server",
+  "version": "1.0.0",
+  "description": "Express backend for the shopping cart application using DummyJSON products",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
